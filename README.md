@@ -1,2 +1,30 @@
-# ai-course-debug-agent
-An AI-assisted workflow for programming experiment analysis, code generation, error diagnosis, and iterative debugging.
+# AI Course Debug Agent
+
+本项目是一个面向高校编程实验场景的 AI Agent 辅助工作流，主要用于解决在线实验平台中题目理解困难、报错信息不清晰、代码调试效率低等问题。
+
+## 核心功能
+
+1. 题目解析：提取实验任务中的 API 要求、输入输出格式和平台检测点。
+2. 代码生成：根据实验要求生成 Python / MindSpore / PyTorch 等实验代码。
+3. 报错分析：根据终端日志、平台实际输出和预期输出定位问题。
+4. 迭代修复：根据运行反馈持续调整代码，直到满足实验平台要求。
+5. 学习辅助：解释关键知识点，帮助学生理解代码背后的原理。
+
+## Agent 工作流
+
+- Requirement Analysis Agent：负责理解题目要求；
+- Code Generation Agent：负责生成初版代码；
+- Debugging Agent：负责分析报错和输出差异；
+- Review Agent：负责检查代码是否符合平台检测要求。
+
+## 应用场景
+
+- Educoder 在线实验平台；
+- MindSpore 数据处理与模型训练实验；
+- Python 编程实验；
+- AI 安全与深度学习课程实验；
+- 课程报告和答辩材料整理。
+
+## 项目价值
+
+该工作流能够降低学生在实验调试过程中的重复性劳动，提高实验完成效率，并帮助初学者从报错信息中理解问题原因。
